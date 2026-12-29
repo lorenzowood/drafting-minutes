@@ -10,9 +10,9 @@ The drafting minutes for [“Deciding that there are things that computers will 
 
 **In brief**
 
-- **LW** wrote the text, first published elsewhere and imported, then made 13 edits here (291 words added, 8 removed).
+- **LW** wrote the text, first published elsewhere and imported, then made 14 edits here (292 words added, 8 removed).
 - **HA** wrote 11 replies in discussions, suggested 1 house rule that LW adopted, wrote the alt text for 2 pictures, accepted by LW; no other part of the text.
-- **DC** ran 2 times, and 7 changes it suggested, such as a dead link replaced by an archived copy, were accepted by LW. 20 tasks it raised that LW settled without discussion, such as adding a word to the dictionary, are not shown.
+- **DC** ran twice, and 7 changes it suggested, such as a dead link replaced by an archived copy, were accepted by LW. 20 tasks it raised that LW settled without discussion, such as adding a word to the dictionary, are not shown.
 
 ---
 
@@ -206,8 +206,6 @@ DC: Spelling: 9 unknown words, 18 unknown names. Images: 6, 6 without alt text, 
 
 *12 Dec, 11:47. Raised by DC (spelling): Names I don't know, so check the spelling: Alexa, Boden, Chergosky, Clippy, Gourley, Jayla, Labor, McKinsey, Moley, Munroe, Nuescheler, Posner, Sensei, Sheeple…*
 
-<details><summary>The discussion, 11 messages</summary>
-
 > **LW:** They all look fine to me. FWIW Sheeple isn't a name -- "sheeple" is an epithet refering to people who do not have their own opinions and therefore follow the herd, like sheep.
 
 > **HA:** Agreed, they're all spelt correctly, and you're right that "sheeple" is an ordinary noun, capitalised here only because it's the comic's title. "Labor" is also right, as it's in the American title of a chapter, but having it in your dictionary could hide a stray US spelling elsewhere.
@@ -240,9 +238,7 @@ DC: Spelling: 9 unknown words, 18 unknown names. Images: 6, 6 without alt text, 
 
 > **HA:** Who or what these are, as far as I can tell. Each suggestion is under its name.
 > 
-> Suggested, name by name: Susskind (British economist; co-wrote The Future of the Professions a…); Sheeple (xkcd comic (no. 610) about everyone thinking they are the o…); Munroe (American cartoonist who created the xkcd webcomic and drew …); McKinsey (McKinsey & Company's economics research arm; wrote the 2017…); Clippy (Microsoft Office's animated paperclip assistant from about …); Nuescheler (Adobe Fellow, formerly CTO of Day Software, who demonstrate…); Sensei (Adobe's AI and machine-learning technology, shown here as a…); Moley (London company making a robotic kitchen; its film treats th…); Boden (British cognitive scientist who wrote on creativity and AI;…); Weizenbaum (MIT computer scientist who wrote ELIZA, an early chatbot th…); Chergosky (Toyota designer who, with colleagues, made the Concept-愛i f…); Yui (The intelligence in the car in Toyota's Concept-愛i film, wh…); Alexa (Amazon's voice assistant, called a toy next to Concept-愛i b…); Gourley (Machine-learning entrepreneur (Quid, Primer) who says a gap…); Posner (University of Chicago law professor; co-wrote Radical Marke…); Weyl (American economist; co-wrote Radical Markets, which propose…); Labor (not a name); Jayla (Made-up Facebook user in Radical Markets who is paid for te…).
-
-</details>
+> Suggested, name by name: Susskind (British economist; co-wrote The Future …); Sheeple (xkcd comic (no. 610) about everyone thi…); Munroe (American cartoonist who created the xkc…); McKinsey (McKinsey & Company's economics research…); Clippy (Microsoft Office's animated paperclip a…); Nuescheler (Adobe Fellow, formerly CTO of Day Softw…); Sensei (Adobe's AI and machine-learning technol…); Moley (London company making a robotic kitchen…); Boden (British cognitive scientist who wrote o…); Weizenbaum (MIT computer scientist who wrote ELIZA,…); Chergosky (Toyota designer who, with colleagues, m…); Yui (The intelligence in the car in Toyota's…); Alexa (Amazon's voice assistant, called a toy …); Gourley (Machine-learning entrepreneur (Quid, Pr…); Posner (University of Chicago law professor; co…); Weyl (American economist; co-wrote Radical Ma…); Labor (not a name); Jayla (Made-up Facebook user in Radical Market…).
 
 ---
 
@@ -259,8 +255,6 @@ DC: Spelling: 9 unknown words, 18 unknown names. Images: 6, 6 without alt text, 
 ### Alt text for a picture, suggested by HA
 
 *12 Dec, 12:00. Raised by DC (pictures): This image has no alt text. Ignore this if the image is only decoration.*
-
-<details><summary>The discussion, 6 messages</summary>
 
 > **LW:** Can you write ALT text? Most of it will be the text from the image, which I can obviously re-type, but would rather not have to bother.
 
@@ -281,8 +275,6 @@ DC: Spelling: 9 unknown words, 18 unknown names. Images: 6, 6 without alt text, 
 > Cartoon of five passengers on a train, facing different ways and ignoring each other. All five share one thought bubble: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”
 > 
 > *Suggested alt text:* Cartoon of five passengers on a train, facing different ways and ignoring each other. All five share one thought bubble: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”
-
-</details>
 
 <img src="deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you-assets/0_xiiVoQWOGSuBjiEh.png" width="200" alt="">
 
@@ -383,6 +375,26 @@ source: https://mithlaw.com/writing/deciding-that-there-are-things-that-computer
 ### Finalised for publication
 
 *29 December 2026*
+
+---
+
+### LW edited
+
+*29 Dec, 01:52. 1 word added, 0 removed.*
+
+~~~~text
+published: 2018-07-20
+{+tags:+} 
+source: https://mithlaw.com/writing/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/
+~~~~
+
+---
+
+### Revised and finalised again
+
+*29 December 2026*
+
+Dated 20 July 2018, when it was first published.
 
 <details><summary>The final text, by LW</summary>
 
@@ -522,3 +534,7 @@ Originally published on Medium at https://medium.com/@lorenzowood/deciding-that-
 ~~~~
 
 </details>
+
+---
+
+*These minutes were generated from the raw events recorded while the piece was written, which are [available as JSON](https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.json), with the same items redacted. The text of each edit is in the minutes above, not in the events.*

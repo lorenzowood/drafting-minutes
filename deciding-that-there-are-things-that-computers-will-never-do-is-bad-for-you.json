@@ -1,0 +1,2154 @@
+{
+  "title": "Deciding that there are things that computers will never do is bad for you",
+  "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+  "generated": "2026-12-29T01:53:33.321Z",
+  "contributors": {
+    "app": {
+      "abbr": "DC",
+      "name": "Deterministic checks",
+      "about": "the app’s own code: spelling, links, pictures and the importer. Not AI. It raises tasks and offers one-click fixes; it cannot change the text unaided"
+    },
+    "author": {
+      "abbr": "LW",
+      "name": "Lorenzo Wood",
+      "about": "the author"
+    },
+    "agent:hermes": {
+      "abbr": "HA",
+      "name": "Hermes agent",
+      "about": "an AI agent. It can comment and suggest; it cannot change the text"
+    }
+  },
+  "events": [
+    {
+      "id": "91858ad42c",
+      "at": "2026-12-12T00:27:21.011Z",
+      "by": "app",
+      "kind": "imported",
+      "source": "https://mithlaw.com/writing/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+      "published": "2018-07-20",
+      "notes": []
+    },
+    {
+      "id": "14fb9820a5",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "pass-run",
+      "pass": "checks",
+      "commit": "2ab7510e1e45863c5a095aa067307aeca8206227",
+      "summary": "Spelling: 9 unknown words, 18 unknown names. Images: 6, 6 without alt text, 0 missing. Links: 33, 19 working, 4 dead, 2 moved, 8 can't tell."
+    },
+    {
+      "id": "943edebabd",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "0ed8f93fc4",
+      "detail": {
+        "type": "spelling",
+        "key": "employability",
+        "message": "\"employability\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "employability",
+            "before": " on these human skills and your ",
+            "after": " is safe from the machines.*\n\n*T"
+          }
+        ],
+        "fixes": []
+      }
+    },
+    {
+      "id": "9f0a20013c",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "92dd253339",
+      "detail": {
+        "type": "spelling",
+        "key": "xkcd",
+        "message": "\"xkcd\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "xkcd",
+            "before": "oQWOGSuBjiEh.png)\n[“Sheeple“ on ",
+            "after": " by Randall Munroe](https://xkcd"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "skid",
+            "replacement": "skid"
+          },
+          {
+            "label": "eked",
+            "replacement": "eked"
+          },
+          {
+            "label": "kc",
+            "replacement": "kc"
+          },
+          {
+            "label": "kid",
+            "replacement": "kid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "55ac29cf3b",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "7e5c1d8bbe",
+      "detail": {
+        "type": "spelling",
+        "key": "optimisers",
+        "message": "\"optimisers\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "optimisers",
+            "before": "eoretical curiosity until query ",
+            "after": " gave relational databases pract"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "optimiser",
+            "replacement": "optimiser"
+          },
+          {
+            "label": "optimises",
+            "replacement": "optimises"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a35d703a48",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "c7b56dabdc",
+      "detail": {
+        "type": "spelling",
+        "key": "eg",
+        "message": "\"eg\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "eg",
+            "before": "been big shifts of jobs out of (",
+            "after": ",) agriculture and manufacturing"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "egg",
+            "replacement": "egg"
+          },
+          {
+            "label": "eh",
+            "replacement": "eh"
+          },
+          {
+            "label": "pg",
+            "replacement": "pg"
+          },
+          {
+            "label": "ego",
+            "replacement": "ego"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c127b1c8bc",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "2e3a9f4372",
+      "detail": {
+        "type": "spelling",
+        "key": "alchemical",
+        "message": "\"alchemical\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "alchemical",
+            "before": "n presented as a uniquely human ",
+            "after": " process, in which people’s indi"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "chemical",
+            "replacement": "chemical"
+          }
+        ]
+      }
+    },
+    {
+      "id": "825a04c405",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "161136e8a9",
+      "detail": {
+        "type": "spelling",
+        "key": "chatbot",
+        "message": "\"chatbot\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "chatbot",
+            "before": " we could recognise today as a “",
+            "after": "”. It conversed in the manner of"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "sabot",
+            "replacement": "sabot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "934a4a6f1b",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "61c507ae20",
+      "detail": {
+        "type": "spelling",
+        "key": "ai",
+        "message": "\"ai\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "ai",
+            "before": "apanese for “love”, pronounced “",
+            "after": "”\n\nThe image above is from a con"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "AI",
+            "replacement": "AI"
+          },
+          {
+            "label": "aid",
+            "replacement": "aid"
+          },
+          {
+            "label": "ail",
+            "replacement": "ail"
+          },
+          {
+            "label": "aim",
+            "replacement": "aim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "581c60b199",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "22d2c4efdd",
+      "detail": {
+        "type": "spelling",
+        "key": "empathetically",
+        "message": "\"empathetically\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "empathetically",
+            "before": "en so.\n\nMaking a machine behave ",
+            "after": " in a way that is useful is hard"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "sympathetically",
+            "replacement": "sympathetically"
+          }
+        ]
+      }
+    },
+    {
+      "id": "55a44c2920",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "d121f51378",
+      "detail": {
+        "type": "spelling",
+        "key": "retargeting",
+        "message": "\"retargeting\" is not in the dictionary.",
+        "anchors": [
+          {
+            "quote": "retargeting",
+            "before": "Would you rather have mindless [",
+            "after": "](https://ladder.io/tactic/Custo"
+          }
+        ],
+        "fixes": []
+      }
+    },
+    {
+      "id": "217be5c41e",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "1ac87eb474",
+      "detail": {
+        "type": "spelling",
+        "key": "names:Alexa,Boden,Chergosky,Clippy,Gourley,Jayla,Labor,McKinsey,Moley,Munroe,Nuescheler,Posner,Sensei,Sheeple,Susskind,Weizenbaum,Weyl,Yui",
+        "message": "Names I don't know, so check the spelling: Alexa, Boden, Chergosky, Clippy, Gourley, Jayla, Labor, McKinsey, Moley, Munroe, Nuescheler, Posner, Sensei, Sheeple, Susskind, Weizenbaum, Weyl, Yui.",
+        "anchors": [
+          {
+            "quote": "Susskind",
+            "before": "it sufficient.*\n\n* * *\n\n[Daniel ",
+            "after": "](https://www.linkedin.com/in/da"
+          },
+          {
+            "quote": "Sheeple",
+            "before": "ssets/0_xiiVoQWOGSuBjiEh.png)\n[“",
+            "after": "“ on xkcd by Randall Munroe](htt"
+          },
+          {
+            "quote": "Munroe",
+            "before": ")\n[“Sheeple“ on xkcd by Randall ",
+            "after": "](https://xkcd.com/610/)\n\nThere’"
+          },
+          {
+            "quote": "McKinsey",
+            "before": "d-report-december-6-2017.ashx), ",
+            "after": " Global Institute, December 2017"
+          },
+          {
+            "quote": "Clippy",
+            "before": "rical rendition of Microsoft’s “",
+            "after": "” assistant in Microsoft Office,"
+          },
+          {
+            "quote": "Nuescheler",
+            "before": "ation. When Adobe Fellow [David ",
+            "after": "](https://www.linkedin.com/in/da"
+          },
+          {
+            "quote": "Sensei",
+            "before": "cheler/) [demonstrated Adobe’s *",
+            "after": "* creative assistance technology"
+          },
+          {
+            "quote": "Moley",
+            "before": "to treat it as an appliance (as ",
+            "after": " shows in its film) or to join i"
+          },
+          {
+            "quote": "Boden",
+            "before": "by cognitive scientist Margaret ",
+            "after": ").\n\nWhile we are probably a long"
+          },
+          {
+            "quote": "Weizenbaum",
+            "before": ", MIT computer scientist Joseph ",
+            "after": " wrote [*ELIZA — a computer prog"
+          },
+          {
+            "quote": "Chergosky",
+            "before": "352f0bb) from 2017, by [William ",
+            "after": "](https://www.linkedin.com/in/wi"
+          },
+          {
+            "quote": "Yui",
+            "before": "died in the car, which he names ",
+            "after": ". Yui was there when Noah was ou"
+          },
+          {
+            "quote": "Alexa",
+            "before": "e something this good? Amazon’s ",
+            "after": " is a toy by comparison, but it "
+          },
+          {
+            "quote": "Gourley",
+            "before": "ine learning entrepreneur [Sean ",
+            "after": "](https://www.linkedin.com/in/sg"
+          },
+          {
+            "quote": "Posner",
+            "before": "hines can’t have empathy?\n\nEric ",
+            "after": " and Glen Weyl, in their book [*"
+          },
+          {
+            "quote": "Weyl",
+            "before": " empathy?\n\nEric Posner and Glen ",
+            "after": ", in their book [*Radical Market"
+          },
+          {
+            "quote": "Labor",
+            "before": "ey begin their chapter *Data as ",
+            "after": "* with [a transcript of an imagi"
+          },
+          {
+            "quote": "Jayla",
+            "before": "y chat between a Facebook user, ",
+            "after": ", and Facebook itself](https://b"
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "abebb065c8",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "5bc5a81c9e",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/0_xiiVoQWOGSuBjiEh.png",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/0_xiiVoQWOGSuBjiEh.png)",
+            "before": " ourselves better than others.\n\n",
+            "after": "\n[“Sheeple“ on xkcd by Randall M"
+          }
+        ]
+      }
+    },
+    {
+      "id": "40e5ea5328",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "84c32cb10d",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/1_-pkedudMI4engkK2oJhnfg.png",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/1_-pkedudMI4engkK2oJhnfg.png)",
+            "before": "ve-owned-netflix-1200823443/).\n\n",
+            "after": "\nFrom [Jobs Lost, Jobs Gained: W"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4b0a592f56",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "b03f14ce8b",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/clippy-copy.png",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/clippy-copy.png)",
+            "before": "orators, without much success.\n\n",
+            "after": "\nSatirical rendition of Microsof"
+          }
+        ]
+      }
+    },
+    {
+      "id": "795fa434fc",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "3d11426fda",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/1_2hrlFWhK9HROUR4wEoisRQ-2048x574.png",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/1_2hrlFWhK9HROUR4wEoisRQ-2048x574.png)",
+            "before": "roducing good, original ideas:\n\n",
+            "after": "\n\nClearly, people do not (always"
+          }
+        ]
+      }
+    },
+    {
+      "id": "501f338bec",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "37e5211a01",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/0_erlUwvtmWYwF-uqN.jpg",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/0_erlUwvtmWYwF-uqN.jpg)",
+            "before": "tube.com/watch?v=G06dEcZ-QTg).\n\n",
+            "after": "\nArtworks created by Creative Ad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11739b4ffe",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "8a56d0acf8",
+      "detail": {
+        "type": "alt-text",
+        "key": "assets/1_KcrndtX73mBE39XcuYm7Dg.png",
+        "message": "This image has no alt text. Ignore this if the image is only decoration.",
+        "anchors": [
+          {
+            "quote": "![](assets/1_KcrndtX73mBE39XcuYm7Dg.png)",
+            "before": "s/moores-law-technology.html).\n\n",
+            "after": "\nStills from [Toyota Concept-愛i "
+          }
+        ]
+      }
+    },
+    {
+      "id": "a5fa6a2436",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "f2bc3a1979",
+      "detail": {
+        "type": "link",
+        "key": "https://www.economist.com/business/2012/01/14/the-last-kodak-moment",
+        "message": "This link refused an automated check (403). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://www.economist.com/business/2012/01/14/the-last-kodak-moment",
+            "before": "digital imaging quickly enough](",
+            "after": ") is often contrasted with the ["
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "da87ef4dd7",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "8ba22590a8",
+      "detail": {
+        "type": "link",
+        "key": "https://www.forbes.com/sites/bruceupbin/2012/04/09/facebook-buys-instagram-for-1-billion-wheres-the-revenue/#2893f7bc4b8a",
+        "message": "This link refused an automated check (403). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://www.forbes.com/sites/bruceupbin/2012/04/09/facebook-buys-instagram-for-1-billion-wheres-the-revenue/#2893f7bc4b8a",
+            "before": "he [meteoric rise of Instagram](",
+            "after": "). [Blockbuster famously passed "
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "fb51ea18cf",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "490e268231",
+      "detail": {
+        "type": "link",
+        "key": "https://www.mckinsey.com/~/media/mckinsey/featured%20insights/future%20of%20organizations/what%20the%20future%20of%20work%20will%20mean%20for%20jobs%20skills%20and%20wages/mgi-jobs-lost-jobs-gained-report-december-6-2017.ashx",
+        "message": "This link returns \"not found\" (404).",
+        "anchors": [
+          {
+            "quote": "https://www.mckinsey.com/~/media/mckinsey/featured%20insights/future%20of%20organizations/what%20the%20future%20of%20work%20will%20mean%20for%20jobs%20skills%20and%20wages/mgi-jobs-lost-jobs-gained-report-december-6-2017.ashx",
+            "before": "itions in a time of Automation](",
+            "after": "), McKinsey Global Institute, De"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-31",
+            "replacement": "https://web.archive.org/web/20180731065753/https://www.mckinsey.com/~/media/mckinsey/featured%20insights/Future%20of%20Organizations/What%20the%20future%20of%20work%20will%20mean%20for%20jobs%20skills%20and%20wages/MGI-Jobs-Lost-Jobs-Gained-Report-December-6-2017.ashx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "098f524b83",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "e0ed8a9a9f",
+      "detail": {
+        "type": "link",
+        "key": "https://www.theatlantic.com/business/archive/2012/01/where-did-all-the-workers-go-60-years-of-economic-change-in-1-graph/252018/",
+        "message": "This link refused an automated check (403). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://www.theatlantic.com/business/archive/2012/01/where-did-all-the-workers-go-60-years-of-economic-change-in-1-graph/252018/",
+            "before": "emand in other sectors to grow](",
+            "after": "). Boosters say that [this time "
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "0f7b935ac0",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "5409420dc1",
+      "detail": {
+        "type": "link",
+        "key": "http://www.woudhuysen.com/automation-anxiety-and-the-future-of-work/",
+        "message": "This link could not be opened (UND_ERR_SOCKET). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "http://www.woudhuysen.com/automation-anxiety-and-the-future-of-work/",
+            "before": " investment and infrastructure](",
+            "after": ") as a tempering force.\n\nIn all "
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "ca653d5633",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "02f0e4f0ab",
+      "detail": {
+        "type": "link",
+        "key": "https://en.oxforddictionaries.com/definition/empathy",
+        "message": "This link now goes to https://languages.oup.com/, which looks like a different page.",
+        "anchors": [
+          {
+            "quote": "https://en.oxforddictionaries.com/definition/empathy",
+            "before": "share the feelings of another”](",
+            "after": "). Sharing someone’s feelings, p"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-21",
+            "replacement": "https://web.archive.org/web/20180721091457/https://en.oxforddictionaries.com/definition/empathy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e0b88f7c33",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "aac95bcfd8",
+      "detail": {
+        "type": "link",
+        "key": "https://en.oxforddictionaries.com/definition/collaborate",
+        "message": "This link now goes to https://languages.oup.com/, which looks like a different page.",
+        "anchors": [
+          {
+            "quote": "https://en.oxforddictionaries.com/definition/collaborate",
+            "before": "tly on an activity or project”](",
+            "after": ").\n\nCollaboration is a skill. It"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-21",
+            "replacement": "https://web.archive.org/web/20180721091452/https://en.oxforddictionaries.com/definition/collaborate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "112f23a129",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "c1aaf125c0",
+      "detail": {
+        "type": "link",
+        "key": "https://youtu.be/BFE5DJjOz-c?t=1h58m46s",
+        "message": "This link goes to a YouTube video that is no longer available. The Wayback Machine has the page, but the video may not play.",
+        "anchors": [
+          {
+            "quote": "https://youtu.be/BFE5DJjOz-c?t=1h58m46s",
+            "before": "creative assistance technology](",
+            "after": "), he presented it as a way to r"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-21",
+            "replacement": "https://web.archive.org/web/20180721091517/https://www.youtube.com/watch?v=BFE5DJjOz-c&feature=youtu.be&t=1h58m46s"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e9f674b61d",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "19007cd456",
+      "detail": {
+        "type": "link",
+        "key": "https://www.youtube.com/watch?v=sr07uR75Qk0",
+        "message": "This link goes to a YouTube video that is no longer available. The Wayback Machine has the page, but the video may not play.",
+        "anchors": [
+          {
+            "quote": "https://www.youtube.com/watch?v=sr07uR75Qk0",
+            "before": "llow them to [connect the dots](",
+            "after": "). Art is as much (more?) about "
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-21",
+            "replacement": "https://web.archive.org/web/20180721091453/https://www.youtube.com/watch?v=sr07uR75Qk0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aea54eae9d",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "6d2d3490ff",
+      "detail": {
+        "type": "link",
+        "key": "https://news.artnet.com/art-world/rutgers-artificial-intelligence-art-1019066",
+        "message": "This link refused an automated check (403). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://news.artnet.com/art-world/rutgers-artificial-intelligence-art-1019066",
+            "before": "rsity, [published in Art World](",
+            "after": ")\n\nThere are well-worn criticism"
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "c0ed1ea6ca",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "ced58edd95",
+      "detail": {
+        "type": "link",
+        "key": "https://dl.acm.org/citation.cfm?id=365168",
+        "message": "This link refused an automated check (403). It is used 2 times. Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://dl.acm.org/citation.cfm?id=365168",
+            "before": "ation between man and machine*](",
+            "after": ")*.* He describes a computer pro"
+          },
+          {
+            "quote": "https://dl.acm.org/citation.cfm?id=365168",
+            "before": "ersing with it.\n\nIn his [paper](",
+            "after": "), Weizenbaum notes that, even t"
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "16ff4e5e7c",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "40413c938c",
+      "detail": {
+        "type": "link",
+        "key": "https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+        "message": "This link could not be opened (UNABLE_TO_GET_ISSUER_CERT_LOCALLY). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+            "before": "constraints of MIT’s [IBM 7094](",
+            "after": ") in 1965. Even an iPhone is rou"
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "ea966919eb",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "f8db12484e",
+      "detail": {
+        "type": "link",
+        "key": "https://www.linkedin.com/in/william-chergosky-9629437",
+        "message": "This link refused an automated check (999). Open it yourself to check.",
+        "anchors": [
+          {
+            "quote": "https://www.linkedin.com/in/william-chergosky-9629437",
+            "before": "om 2017, by [William Chergosky](",
+            "after": ") and colleagues. [The film](htt"
+          }
+        ],
+        "info": true
+      }
+    },
+    {
+      "id": "5be2124d7b",
+      "at": "2026-12-12T00:27:29.029Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "475ddb9b88",
+      "detail": {
+        "type": "link",
+        "key": "https://ladder.io/tactic/Customer-Retargeting",
+        "message": "This link returns \"not found\" (404).",
+        "anchors": [
+          {
+            "quote": "https://ladder.io/tactic/Customer-Retargeting",
+            "before": "her have mindless [retargeting](",
+            "after": ") of a few human-created banners"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Wayback Machine copy from 2018-07-21",
+            "replacement": "https://web.archive.org/web/20180721091458/https://ladder.io/tactic/Customer-Retargeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3222a8003c",
+      "at": "2026-12-12T00:39:01.993Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "0ed8f93fc4",
+      "state": "resolved"
+    },
+    {
+      "id": "e2430b4475",
+      "at": "2026-12-12T00:39:06.603Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "92dd253339",
+      "state": "resolved"
+    },
+    {
+      "id": "672bdeefc1",
+      "at": "2026-12-12T00:39:14.098Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "7e5c1d8bbe",
+      "state": "resolved"
+    },
+    {
+      "id": "dedffe2dbb",
+      "at": "2026-12-12T00:41:23.589Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "2e3a9f4372",
+      "state": "resolved"
+    },
+    {
+      "id": "d7dee6386c",
+      "at": "2026-12-12T00:41:28.848Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "161136e8a9",
+      "state": "resolved"
+    },
+    {
+      "id": "b8d030b9b4",
+      "at": "2026-12-12T00:41:37.067Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "61c507ae20",
+      "state": "ignored"
+    },
+    {
+      "id": "2649f2191f",
+      "at": "2026-12-12T00:41:43.764Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "22d2c4efdd",
+      "state": "resolved"
+    },
+    {
+      "id": "16eaeb4a72",
+      "at": "2026-12-12T00:41:48.463Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "d121f51378",
+      "state": "resolved"
+    },
+    {
+      "id": "0032760c34",
+      "at": "2026-12-12T01:08:08.424Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "475ddb9b88",
+      "before": "https://ladder.io/tactic/Customer-Retargeting",
+      "after": "https://web.archive.org/web/20180721091458/https://ladder.io/tactic/Customer-Retargeting",
+      "places": 1
+    },
+    {
+      "id": "3256537bd5",
+      "at": "2026-12-12T01:08:08.424Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "475ddb9b88",
+      "state": "accepted"
+    },
+    {
+      "id": "f89c448409",
+      "at": "2026-12-12T01:08:30.451Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "f8db12484e",
+      "state": "resolved"
+    },
+    {
+      "id": "a9a56170f0",
+      "at": "2026-12-12T01:10:11.021Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "846393478c",
+      "at": "2026-12-12T01:10:16.384Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 0,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "3dce532357",
+      "at": "2026-12-12T11:46:03.685Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "c7b56dabdc",
+      "text": "This is the short form meaning \"for example\". I like the Economist style guide as a rule, and they use \"eg,\" and \"ie,\", not \"e.g.\" etc. Please remember that rule."
+    },
+    {
+      "id": "87c3784e4c",
+      "at": "2026-12-12T11:46:08.843Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "c7b56dabdc",
+      "text": "Agreed: that is the Economist's convention, with no full points and a comma after each, so \"eg,\" is right as it stands.",
+      "proposal": {
+        "style": "Follow the Economist style guide as a rule. Write \"eg,\" and \"ie,\" in lower case with no full points and a comma after each, never \"e.g.\" or \"i.e.\".",
+        "words": [
+          "eg",
+          "ie"
+        ]
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "e5ecfe60ba",
+      "at": "2026-12-12T11:46:17.201Z",
+      "by": "author",
+      "kind": "proposal-accepted",
+      "task": "c7b56dabdc",
+      "comment": "87c3784e4c",
+      "proposal": {
+        "style": "Follow the Economist style guide as a rule. Write \"eg,\" and \"ie,\" in lower case with no full points and a comma after each, never \"e.g.\" or \"i.e.\".",
+        "words": [
+          "eg",
+          "ie"
+        ]
+      }
+    },
+    {
+      "id": "6a63c08bec",
+      "at": "2026-12-12T11:46:17.201Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "c7b56dabdc",
+      "state": "resolved"
+    },
+    {
+      "id": "db4e97b701",
+      "at": "2026-12-12T11:47:13.550Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "They all look fine to me. FWIW Sheeple isn't a name -- \"sheeple\" is an epithet refering to people who do not have their own opinions and therefore follow the herd, like sheep."
+    },
+    {
+      "id": "1c0f77130b",
+      "at": "2026-12-12T11:47:22.726Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Agreed, they're all spelt correctly, and you're right that \"sheeple\" is an ordinary noun, capitalised here only because it's the comic's title. \"Labor\" is also right, as it's in the American title of a chapter, but having it in your dictionary could hide a stray US spelling elsewhere.\n\nTwo things next to Susskind that a spelling check won't catch: the book's title is missing a \"the\" before \"Professions\", and \"accounts\" in the list of professionals should be \"accountants\".",
+      "proposal": {
+        "words": [
+          "Alexa",
+          "Boden",
+          "Chergosky",
+          "Clippy",
+          "Gourley",
+          "Jayla",
+          "Labor",
+          "McKinsey",
+          "Moley",
+          "Munroe",
+          "Nuescheler",
+          "Posner",
+          "Sensei",
+          "Sheeple",
+          "sheeple",
+          "Susskind",
+          "Weizenbaum",
+          "Weyl",
+          "Yui"
+        ]
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "359bab1224",
+      "at": "2026-12-12T11:48:08.004Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Yes, we should fix both of those. Oh, wait; do I have to fix them?"
+    },
+    {
+      "id": "58cec84d8a",
+      "at": "2026-12-12T11:48:13.150Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Yes, I'm afraid so: I can't change the article, so both are yours to make. They're in the same sentence, the one that opens with Daniel Susskind: \"the\" goes before \"Professions\" in the book title, and \"accounts\" becomes \"accountants\".",
+      "model": "hermes-agent"
+    },
+    {
+      "id": "21f37b7bd5",
+      "at": "2026-12-12T11:48:43.602Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "8e3a7910ee",
+      "at": "2026-12-12T11:48:47.612Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "646da66d7f",
+      "at": "2026-12-12T11:49:10.542Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Done. The names are all still highlighted, though. I don't want to add them to dictionary, I don't think."
+    },
+    {
+      "id": "e9d4d46804",
+      "at": "2026-12-12T11:49:16.676Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "That's fine: the names are all spelt correctly, so you can leave the highlights and ignore them. They're there only because the checker doesn't know the words, and adding them to your dictionary is the only way I can offer to clear them. If this task has an option to close or dismiss it, that's safe to use.\n\nBoth of your fixes are in the article and look right.",
+      "model": "hermes-agent"
+    },
+    {
+      "id": "bc65b0a2f4",
+      "at": "2026-12-12T11:52:12.241Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Can't we have \"ignore\" like before?"
+    },
+    {
+      "id": "e21a822014",
+      "at": "2026-12-12T11:52:17.387Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "It would be the right option here, but I can't ignore words for you: all I can offer is adding them to your dictionary. I can't see the app's own controls either, so I don't know whether \"ignore\" has moved or been removed. If it's gone, it's worth asking for it back, because correctly spelt names you don't want in your dictionary are just what it's for.\n\nNothing is left to fix in this task, so the highlights are safe to leave.",
+      "model": "hermes-agent"
+    },
+    {
+      "id": "85b352bde1",
+      "at": "2026-12-12T11:58:08.564Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Oh, can't I ask for it back in this discussion, then? Happy to talk to Herdr."
+    },
+    {
+      "id": "c801c17c75",
+      "at": "2026-12-12T11:58:13.634Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Not from here, I'm afraid: I can only discuss the article, and I can't pass requests on or change the app. If Herdr is where the app gets worked on, that's the place to ask.\n\nThe request is for an \"ignore\" option on spelling tasks that clears the highlights for this article only, without adding anything to your dictionary. It should cover a whole group of words at once, as you have 18 here.",
+      "model": "hermes-agent"
+    },
+    {
+      "id": "8825395d92",
+      "at": "2026-12-12T12:00:11.012Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "Can you write ALT text? Most of it will be the text from the image, which I can obviously re-type, but would rather not have to bother."
+    },
+    {
+      "id": "c387836ff6",
+      "at": "2026-12-12T12:00:19.197Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "The image came through this time. This has the full text of the cartoon plus a short description of the scene, because the joke depends on all five passengers sharing the same thought.",
+      "proposal": {
+        "alt": "Cartoon of five stick-figure passengers in a train carriage, ignoring one another. They share a single thought bubble, each thinking the same thing: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”"
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "8f2323357e",
+      "at": "2026-12-12T12:01:41.619Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "Yes it does; can you write the ALT text?"
+    },
+    {
+      "id": "dd18a15f73",
+      "at": "2026-12-12T12:01:49.825Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "Here it is, with the cartoon's text in full and the scene described around it.",
+      "proposal": {
+        "alt": "Cartoon of five stick figures in a train carriage, three sitting and two standing, none looking at each other. All five share a single thought bubble: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”"
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "de64bb425d",
+      "at": "2026-12-12T12:02:00.226Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "Here it is where?"
+    },
+    {
+      "id": "d2b9d02201",
+      "at": "2026-12-12T12:02:10.447Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "5bc5a81c9e",
+      "text": "Sorry, I said it was there but never included it. Here it is:\n\nCartoon of five passengers on a train, facing different ways and ignoring each other. All five share one thought bubble: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”",
+      "proposal": {
+        "alt": "Cartoon of five passengers on a train, facing different ways and ignoring each other. All five share one thought bubble: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”"
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "c71029f137",
+      "at": "2026-12-16T20:39:12.755Z",
+      "by": "author",
+      "kind": "task-comment",
+      "task": "84c32cb10d",
+      "text": "Please suggest ALT text for this image"
+    },
+    {
+      "id": "f09a9d2ff3",
+      "at": "2026-12-16T20:39:44.821Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "84c32cb10d",
+      "text": "I've assumed the attached picture is the McKinsey bubble chart, Exhibit E2. It arrived without a clear link to this image, so please check it's the right one. The caption already names the source, so the alt text just needs to say what the chart shows.",
+      "proposal": {
+        "alt": "Bubble chart plotting countries by GDP per capita against the share of current work activities that automation could displace by 2030. The share rises with income, from about 5 per cent in Kenya to about 26 per cent in Japan, with most rich countries between 20 and 25 per cent. China and India have by far the largest numbers of jobs potentially displaced."
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "ffa2edc65f",
+      "at": "2026-12-16T20:48:27.247Z",
+      "by": "author",
+      "kind": "proposal-accepted",
+      "task": "84c32cb10d",
+      "comment": "f09a9d2ff3",
+      "proposal": {
+        "alt": "Bubble chart plotting countries by GDP per capita against the share of current work activities that automation could displace by 2030. The share rises with income, from about 5 per cent in Kenya to about 26 per cent in Japan, with most rich countries between 20 and 25 per cent. China and India have by far the largest numbers of jobs potentially displaced."
+      }
+    },
+    {
+      "id": "99fd56eb95",
+      "at": "2026-12-16T20:48:27.247Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "84c32cb10d",
+      "before": "![](assets/1_-pkedudMI4engkK2oJhnfg.png)",
+      "after": "![Bubble chart plotting countries by GDP per capita against the share of current work activities that automation could displace by 2030. The share rises with income, from about 5 per cent in Kenya to about 26 per cent in Japan, with most rich countries between 20 and 25 per cent. China and India have by far the largest numbers of jobs potentially displaced.](assets/1_-pkedudMI4engkK2oJhnfg.png)",
+      "places": 1
+    },
+    {
+      "id": "bd423b7192",
+      "at": "2026-12-16T20:48:27.247Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "84c32cb10d",
+      "state": "accepted"
+    },
+    {
+      "id": "bea2c5778a",
+      "at": "2026-12-16T20:51:03.791Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 87,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "6d7a765b7b",
+      "at": "2026-12-16T20:51:03.936Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "b03f14ce8b",
+      "state": "resolved"
+    },
+    {
+      "id": "d97c716b31",
+      "at": "2026-12-16T20:52:28.766Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 58,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "22108f1201",
+      "at": "2026-12-16T20:52:28.848Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "3d11426fda",
+      "state": "resolved"
+    },
+    {
+      "id": "dd7d6b574f",
+      "at": "2026-12-16T20:54:22.882Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 64,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "b7f41a26bc",
+      "at": "2026-12-16T20:54:23.100Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "37e5211a01",
+      "state": "resolved"
+    },
+    {
+      "id": "0cb2b30239",
+      "at": "2026-12-16T20:56:48.731Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 60,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "4855ee9a04",
+      "at": "2026-12-16T20:56:49.110Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "8a56d0acf8",
+      "state": "resolved"
+    },
+    {
+      "id": "f7181e609c",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "pass-run",
+      "pass": "checks",
+      "commit": "7de52c41088da777483a34abb0a255f6215fc11e",
+      "summary": "Spelling: 0 new unknown words, 0 new unknown names. Images: 6, 1 without alt text, 0 missing. Links: 33, 26 working, 4 dead, 2 moved, 1 can't tell (9 opened in a browser)."
+    },
+    {
+      "id": "e57fe8ce91",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "f2bc3a1979",
+      "text": "Checked again: This link works in a browser, where the page is called “The last Kodak moment?”."
+    },
+    {
+      "id": "527929bbe4",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "f2bc3a1979",
+      "state": "resolved"
+    },
+    {
+      "id": "4a53703180",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "8ba22590a8",
+      "text": "Checked again: This link works in a browser, where the page is called “Facebook Buys Instagram For $1 Billion. Smart Arbitrage.”."
+    },
+    {
+      "id": "d6efda5def",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "8ba22590a8",
+      "state": "resolved"
+    },
+    {
+      "id": "7271e839f7",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "e0ed8a9a9f",
+      "text": "Checked again: This link works in a browser, where the page is called “Where Did All the Workers Go? 60 Years of Economic Change in 1 Graph - The Atlantic”."
+    },
+    {
+      "id": "3946d2ea1b",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "e0ed8a9a9f",
+      "state": "resolved"
+    },
+    {
+      "id": "4ff7a668c6",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "5409420dc1",
+      "text": "Checked again: This link works in a browser, where the page is called “Automation anxiety and the future of work - Woudhuysen”."
+    },
+    {
+      "id": "e47abc5d37",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "5409420dc1",
+      "state": "resolved"
+    },
+    {
+      "id": "3af2a238f9",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "6d2d3490ff",
+      "text": "Checked again: This link works in a browser, where the page is called “A.I.-Generated Art Now Looks More Convincingly Human Than Work at Art Basel, Study Says”."
+    },
+    {
+      "id": "9823cc7b97",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "6d2d3490ff",
+      "state": "resolved"
+    },
+    {
+      "id": "ce874729b2",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "ced58edd95",
+      "text": "Checked again: This link works in a browser, where the page is called “ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine | Communications of the ACM”."
+    },
+    {
+      "id": "3adae12203",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "ced58edd95",
+      "state": "resolved"
+    },
+    {
+      "id": "ab4ba5e4a3",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-comment",
+      "task": "40413c938c",
+      "text": "Checked again: This link opens in a browser, but the page says it isn't there (“IBM notice: The page you requested cannot be displayed”)."
+    },
+    {
+      "id": "40ed0e6134",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-changed",
+      "task": "40413c938c",
+      "state": "resolved"
+    },
+    {
+      "id": "83c9bdd869",
+      "at": "2026-12-16T21:12:27.472Z",
+      "by": "app",
+      "kind": "task-raised",
+      "task": "460bffc6fe",
+      "detail": {
+        "type": "link",
+        "key": "https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+        "message": "This link opens in a browser, but the page says it isn't there (“IBM notice: The page you requested cannot be displayed”).",
+        "anchors": [
+          {
+            "quote": "https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+            "before": "constraints of MIT’s [IBM 7094](",
+            "after": ") in 1965. Even an iPhone is rou"
+          }
+        ],
+        "fixes": [
+          {
+            "label": "Use the Wayback Machine copy from 21 July 2018",
+            "replacement": "https://web.archive.org/web/20180721091451/https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a3b49f4062",
+      "at": "2026-12-16T21:57:36.796Z",
+      "by": "author",
+      "kind": "proposal-accepted",
+      "task": "5bc5a81c9e",
+      "comment": "c387836ff6",
+      "proposal": {
+        "alt": "Cartoon of five stick-figure passengers in a train carriage, ignoring one another. They share a single thought bubble, each thinking the same thing: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”"
+      }
+    },
+    {
+      "id": "ab3b74e2a8",
+      "at": "2026-12-16T21:57:36.796Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "5bc5a81c9e",
+      "before": "![](assets/0_xiiVoQWOGSuBjiEh.png)",
+      "after": "![Cartoon of five stick-figure passengers in a train carriage, ignoring one another. They share a single thought bubble, each thinking the same thing: “Look at these people. Glassy-eyed automatons going about their daily lives, never stopping to look around and think! I’m the only conscious human in a world of sheep.”](assets/0_xiiVoQWOGSuBjiEh.png)",
+      "places": 1
+    },
+    {
+      "id": "52afeee84f",
+      "at": "2026-12-16T21:57:36.796Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "5bc5a81c9e",
+      "state": "accepted"
+    },
+    {
+      "id": "ff22d0aeb6",
+      "at": "2026-12-22T23:12:09.936Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "490e268231",
+      "before": "https://www.mckinsey.com/~/media/mckinsey/featured%20insights/future%20of%20organizations/what%20the%20future%20of%20work%20will%20mean%20for%20jobs%20skills%20and%20wages/mgi-jobs-lost-jobs-gained-report-december-6-2017.ashx",
+      "after": "https://web.archive.org/web/20180731065753/https://www.mckinsey.com/~/media/mckinsey/featured%20insights/Future%20of%20Organizations/What%20the%20future%20of%20work%20will%20mean%20for%20jobs%20skills%20and%20wages/MGI-Jobs-Lost-Jobs-Gained-Report-December-6-2017.ashx",
+      "places": 1
+    },
+    {
+      "id": "f45bb54cc1",
+      "at": "2026-12-22T23:12:09.936Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "490e268231",
+      "state": "accepted"
+    },
+    {
+      "id": "17b777190f",
+      "at": "2026-12-22T23:12:23.072Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "02f0e4f0ab",
+      "before": "https://en.oxforddictionaries.com/definition/empathy",
+      "after": "https://web.archive.org/web/20180721091457/https://en.oxforddictionaries.com/definition/empathy",
+      "places": 1
+    },
+    {
+      "id": "a7a2ee683d",
+      "at": "2026-12-22T23:12:23.072Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "02f0e4f0ab",
+      "state": "accepted"
+    },
+    {
+      "id": "9558e59806",
+      "at": "2026-12-22T23:12:25.508Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "aac95bcfd8",
+      "before": "https://en.oxforddictionaries.com/definition/collaborate",
+      "after": "https://web.archive.org/web/20180721091452/https://en.oxforddictionaries.com/definition/collaborate",
+      "places": 1
+    },
+    {
+      "id": "9646abf545",
+      "at": "2026-12-22T23:12:25.508Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "aac95bcfd8",
+      "state": "accepted"
+    },
+    {
+      "id": "8061bb3ee7",
+      "at": "2026-12-22T23:12:28.396Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "c1aaf125c0",
+      "before": "https://youtu.be/BFE5DJjOz-c?t=1h58m46s",
+      "after": "https://web.archive.org/web/20180721091517/https://www.youtube.com/watch?v=BFE5DJjOz-c&feature=youtu.be&t=1h58m46s",
+      "places": 1
+    },
+    {
+      "id": "1487369c61",
+      "at": "2026-12-22T23:12:28.396Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "c1aaf125c0",
+      "state": "accepted"
+    },
+    {
+      "id": "57720ecc1e",
+      "at": "2026-12-22T23:12:29.937Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "19007cd456",
+      "before": "https://www.youtube.com/watch?v=sr07uR75Qk0",
+      "after": "https://web.archive.org/web/20180721091453/https://www.youtube.com/watch?v=sr07uR75Qk0",
+      "places": 1
+    },
+    {
+      "id": "d27c43ca62",
+      "at": "2026-12-22T23:12:29.937Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "19007cd456",
+      "state": "accepted"
+    },
+    {
+      "id": "80e314bc69",
+      "at": "2026-12-22T23:12:32.497Z",
+      "by": "author",
+      "kind": "fix-applied",
+      "task": "460bffc6fe",
+      "before": "https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+      "after": "https://web.archive.org/web/20180721091451/https://www-03.ibm.com/ibm/history/exhibits/mainframe/mainframe_PP7094.html",
+      "places": 1
+    },
+    {
+      "id": "f287598c39",
+      "at": "2026-12-22T23:12:32.497Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "460bffc6fe",
+      "state": "accepted"
+    },
+    {
+      "id": "919627a3ce",
+      "at": "2026-12-27T16:24:49.195Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 2,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "7da5b2a4e9",
+      "at": "2026-12-27T17:00:55.476Z",
+      "by": "agent:hermes",
+      "kind": "task-comment",
+      "task": "1ac87eb474",
+      "text": "Who or what these are, as far as I can tell. Each suggestion is under its name.",
+      "proposal": {
+        "people": [
+          {
+            "word": "Susskind",
+            "kind": "person",
+            "name": "Daniel Susskind",
+            "summary": "British economist; co-wrote The Future of the Professions and found professionals sure their own jobs were safe",
+            "links": [
+              "https://en.wikipedia.org/wiki/Daniel_Susskind"
+            ]
+          },
+          {
+            "word": "Sheeple",
+            "kind": "other",
+            "name": "Sheeple",
+            "summary": "xkcd comic (no. 610) about everyone thinking they are the only conscious person; used to show illusory superiority",
+            "links": [
+              "https://xkcd.com/610/"
+            ]
+          },
+          {
+            "word": "Munroe",
+            "kind": "person",
+            "name": "Randall Munroe",
+            "summary": "American cartoonist who created the xkcd webcomic and drew \"Sheeple\"",
+            "links": [
+              "https://en.wikipedia.org/wiki/Randall_Munroe",
+              "https://xkcd.com/"
+            ]
+          },
+          {
+            "word": "McKinsey",
+            "kind": "organisation",
+            "name": "McKinsey Global Institute",
+            "summary": "McKinsey & Company's economics research arm; wrote the 2017 report on jobs and automation",
+            "links": [
+              "https://en.wikipedia.org/wiki/McKinsey_%26_Company",
+              "https://www.mckinsey.com/mgi"
+            ]
+          },
+          {
+            "word": "Clippy",
+            "kind": "product",
+            "name": "Clippy",
+            "summary": "Microsoft Office's animated paperclip assistant from about 1997, given as an example of a failed machine collaborator",
+            "links": [
+              "https://en.wikipedia.org/wiki/Office_Assistant"
+            ]
+          },
+          {
+            "word": "Nuescheler",
+            "kind": "person",
+            "name": "David Nuescheler",
+            "summary": "Adobe Fellow, formerly CTO of Day Software, who demonstrated Adobe's Sensei creative-assistance technology",
+            "links": []
+          },
+          {
+            "word": "Sensei",
+            "kind": "product",
+            "name": "Adobe Sensei",
+            "summary": "Adobe's AI and machine-learning technology, shown here as a creative assistant",
+            "links": [
+              "https://business.adobe.com/products/sensei.html"
+            ]
+          },
+          {
+            "word": "Moley",
+            "kind": "company",
+            "name": "Moley Robotics",
+            "summary": "London company making a robotic kitchen; its film treats the kitchen as an appliance",
+            "links": [
+              "https://en.wikipedia.org/wiki/Moley_Robotics"
+            ]
+          },
+          {
+            "word": "Boden",
+            "kind": "person",
+            "name": "Margaret Boden",
+            "summary": "British cognitive scientist who wrote on creativity and AI; her essay is cited for criticisms of machine creativity",
+            "links": [
+              "https://en.wikipedia.org/wiki/Margaret_Boden"
+            ]
+          },
+          {
+            "word": "Weizenbaum",
+            "kind": "person",
+            "name": "Joseph Weizenbaum",
+            "summary": "MIT computer scientist who wrote ELIZA, an early chatbot that gave an illusion of understanding",
+            "links": [
+              "https://en.wikipedia.org/wiki/Joseph_Weizenbaum"
+            ]
+          },
+          {
+            "word": "Chergosky",
+            "kind": "person",
+            "name": "William Chergosky",
+            "summary": "Toyota designer who, with colleagues, made the Concept-愛i film",
+            "links": []
+          },
+          {
+            "word": "Yui",
+            "kind": "other",
+            "name": "Yui",
+            "summary": "The intelligence in the car in Toyota's Concept-愛i film, which behaves with empathy towards Noah's family",
+            "links": []
+          },
+          {
+            "word": "Alexa",
+            "kind": "product",
+            "name": "Amazon Alexa",
+            "summary": "Amazon's voice assistant, called a toy next to Concept-愛i but commercially successful",
+            "links": [
+              "https://en.wikipedia.org/wiki/Amazon_Alexa"
+            ]
+          },
+          {
+            "word": "Gourley",
+            "kind": "person",
+            "name": "Sean Gourley",
+            "summary": "Machine-learning entrepreneur (Quid, Primer) who says a gap will remain where human labour is cheaper than electricity",
+            "links": []
+          },
+          {
+            "word": "Posner",
+            "kind": "person",
+            "name": "Eric Posner",
+            "summary": "University of Chicago law professor; co-wrote Radical Markets with Glen Weyl",
+            "links": [
+              "https://en.wikipedia.org/wiki/Eric_Posner"
+            ]
+          },
+          {
+            "word": "Weyl",
+            "kind": "person",
+            "name": "Glen Weyl",
+            "summary": "American economist; co-wrote Radical Markets, which proposes the term \"collective intelligence\"",
+            "links": [
+              "https://en.wikipedia.org/wiki/Glen_Weyl"
+            ]
+          },
+          {
+            "word": "Labor",
+            "kind": "word",
+            "name": "Labor",
+            "summary": "",
+            "links": []
+          },
+          {
+            "word": "Jayla",
+            "kind": "other",
+            "name": "Jayla",
+            "summary": "Made-up Facebook user in Radical Markets who is paid for telling Facebook about her friends",
+            "links": []
+          }
+        ]
+      },
+      "model": "hermes-agent"
+    },
+    {
+      "id": "bfdedc2893",
+      "at": "2026-12-27T17:02:59.310Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "daniel-susskind",
+      "name": "Daniel Susskind",
+      "added": true
+    },
+    {
+      "id": "da3d4f0e61",
+      "at": "2026-12-27T17:03:52.244Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "sheeple",
+      "name": "Sheeple",
+      "added": true
+    },
+    {
+      "id": "231ccee2fc",
+      "at": "2026-12-27T17:04:06.361Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "randall-munroe",
+      "name": "Randall Munroe",
+      "added": true
+    },
+    {
+      "id": "e2e5ed63d0",
+      "at": "2026-12-27T17:04:16.462Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "mckinsey-global-institute",
+      "name": "McKinsey Global Institute",
+      "added": true
+    },
+    {
+      "id": "f67c1ccce0",
+      "at": "2026-12-27T17:04:30.941Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "clippy",
+      "name": "Clippy",
+      "added": true
+    },
+    {
+      "id": "948c5b161c",
+      "at": "2026-12-27T17:04:39.388Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "david-nuescheler",
+      "name": "David Nuescheler",
+      "added": true
+    },
+    {
+      "id": "ea7c289cec",
+      "at": "2026-12-27T17:04:56.478Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "adobe-sensei",
+      "name": "Adobe Sensei",
+      "added": true
+    },
+    {
+      "id": "bd098aceb0",
+      "at": "2026-12-27T17:05:19.488Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "moley-robotics",
+      "name": "Moley Robotics",
+      "added": true
+    },
+    {
+      "id": "a7c8449808",
+      "at": "2026-12-27T17:05:28.259Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "margaret-boden",
+      "name": "Margaret Boden",
+      "added": true
+    },
+    {
+      "id": "63d703d544",
+      "at": "2026-12-27T17:05:32.840Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "joseph-weizenbaum",
+      "name": "Joseph Weizenbaum",
+      "added": true
+    },
+    {
+      "id": "0ffd9158b7",
+      "at": "2026-12-27T17:07:08.655Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "william-chergosky",
+      "name": "William Chergosky",
+      "added": true
+    },
+    {
+      "id": "30a646e3e2",
+      "at": "2026-12-27T17:07:26.900Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "yui",
+      "name": "Yui",
+      "added": true
+    },
+    {
+      "id": "ead76ee87f",
+      "at": "2026-12-27T17:07:41.189Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "amazon-alexa",
+      "name": "Amazon Alexa",
+      "added": true
+    },
+    {
+      "id": "f98ec936b6",
+      "at": "2026-12-27T17:08:24.627Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "sean-gourley",
+      "name": "Sean Gourley",
+      "added": true
+    },
+    {
+      "id": "4dc6c289a9",
+      "at": "2026-12-27T17:08:33.833Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "eric-posner",
+      "name": "Eric Posner",
+      "added": true
+    },
+    {
+      "id": "23cf83fd34",
+      "at": "2026-12-27T17:08:42.988Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "glen-weyl",
+      "name": "Glen Weyl",
+      "added": true
+    },
+    {
+      "id": "6536ff0ba0",
+      "at": "2026-12-27T17:08:56.297Z",
+      "by": "author",
+      "kind": "name-handled",
+      "task": "1ac87eb474",
+      "word": "Labor",
+      "how": "dictionary"
+    },
+    {
+      "id": "87ea15717c",
+      "at": "2026-12-27T17:09:11.898Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "jayla",
+      "name": "Jayla",
+      "added": true
+    },
+    {
+      "id": "3e76acfddf",
+      "at": "2026-12-27T17:09:11.898Z",
+      "by": "author",
+      "kind": "task-changed",
+      "task": "1ac87eb474",
+      "state": "resolved"
+    },
+    {
+      "id": "e0d0e71112",
+      "at": "2026-12-27T17:09:54.753Z",
+      "by": "author",
+      "kind": "person-saved",
+      "entry": "yui",
+      "name": "Yui",
+      "added": false
+    },
+    {
+      "id": "d2c2f89d59",
+      "at": "2026-12-28T14:19:21.725Z",
+      "by": "app",
+      "kind": "published",
+      "where": "mithlaw.com",
+      "url": "https://mithlaw.com/writing/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+      "commit": "",
+      "earlier": true,
+      "date": "2018-07-20"
+    },
+    {
+      "id": "ea7325250f",
+      "at": "2026-12-28T19:47:10.499Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 6,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "372f92f780",
+      "at": "2026-12-28T19:48:21.722Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "a1a6d78452",
+      "at": "2026-12-28T19:48:31.775Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 9,
+      "wordsRemoved": 1
+    },
+    {
+      "id": "859f53ab54",
+      "at": "2026-12-28T19:50:15.473Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "4e5f4d38a4",
+      "at": "2026-12-29T00:55:28.455Z",
+      "by": "author",
+      "kind": "published",
+      "where": "writing-internal.mithlaw.com",
+      "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+      "commit": "f1e5dfa7814ba923a159f77626da5c0213745abc",
+      "minutes": "https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.md",
+      "withheld": [],
+      "date": "2026-12-29",
+      "links": [
+        {
+          "id": "49fons",
+          "code": "daniel-susskind"
+        },
+        {
+          "id": "mxardq",
+          "code": "the-future-of-the-professions"
+        },
+        {
+          "id": "tocfjl",
+          "code": "xkcd-sheeple"
+        },
+        {
+          "id": "cctest",
+          "code": "the-last-kodak-moment"
+        },
+        {
+          "id": "gytbw1",
+          "code": "facebook-buys-instagram-for-1"
+        },
+        {
+          "id": "a9diew",
+          "code": "epic-fail-how-blockbuster-could"
+        },
+        {
+          "id": "mawq5y",
+          "code": "mgi-jobs-lost-jobs-gained-report"
+        },
+        {
+          "id": "lum8ds",
+          "code": "where-did-all-the-workers-go-60"
+        },
+        {
+          "id": "3u2uov",
+          "code": "tectonic-shifts-in-employment"
+        },
+        {
+          "id": "wt30cw",
+          "code": "openai"
+        },
+        {
+          "id": "3bsc5l",
+          "code": "automation-anxiety-and-the"
+        },
+        {
+          "id": "phv00n",
+          "code": "empathy"
+        },
+        {
+          "id": "pjknpy",
+          "code": "collaborate"
+        },
+        {
+          "id": "gdw0jv",
+          "code": "david-nuescheler"
+        },
+        {
+          "id": "55hrd7",
+          "code": "full-adobe-max-2017-presentation"
+        },
+        {
+          "id": "31s7ek",
+          "code": "moley-robotics"
+        },
+        {
+          "id": "dbh93d",
+          "code": "steve-jobs-connecting-the-dots"
+        },
+        {
+          "id": "rlkqhs",
+          "code": "world-leader-in-artificial"
+        },
+        {
+          "id": "dd4h6e",
+          "code": "pdf"
+        },
+        {
+          "id": "1oguqy",
+          "code": "progressive-growing-of-gans-for"
+        },
+        {
+          "id": "h2867g",
+          "code": "rutgers-artificial-intelligence"
+        },
+        {
+          "id": "3gi6c6",
+          "code": "nutshell"
+        },
+        {
+          "id": "bxugf0",
+          "code": "eliza-a-computer-program-for-the"
+        },
+        {
+          "id": "vtwbte",
+          "code": "eliza-as-a-chatbot"
+        },
+        {
+          "id": "ijztky",
+          "code": "ibm-archives-7094-data"
+        },
+        {
+          "id": "og97xk",
+          "code": "intel-labs"
+        },
+        {
+          "id": "9l3a8y",
+          "code": "toyota-concept-i"
+        },
+        {
+          "id": "5lcai0",
+          "code": "william-chergosky-9629437"
+        },
+        {
+          "id": "3a7zfo",
+          "code": "sean-gourley"
+        },
+        {
+          "id": "jg7a0r",
+          "code": "facedetect-face-detect-py-at"
+        },
+        {
+          "id": "fg8ltz",
+          "code": "ladder-io"
+        },
+        {
+          "id": "9ysm8i",
+          "code": "radical-markets-uprooting"
+        },
+        {
+          "id": "tm57pm",
+          "code": "radical-markets-uprooting-2"
+        }
+      ]
+    },
+    {
+      "id": "231374262",
+      "at": "2026-12-29T01:19:29.644Z",
+      "by": "author",
+      "kind": "drafted-elsewhere",
+      "where": "writing.lorenzowood.com",
+      "editUrl": "https://writing.lorenzowood.com/publish/post/231374262"
+    },
+    {
+      "id": "d9cd998947",
+      "at": "2026-12-29T01:32:05.288Z",
+      "by": "author",
+      "kind": "published",
+      "where": "writing.lorenzowood.com",
+      "url": "https://writing.lorenzowood.com/p/deciding-that-there-are-things-that",
+      "commit": "c6056d49c9a2ec23f74e147654731a40b6c75c06",
+      "syndicated": true,
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ba730b8050",
+      "at": "2026-12-29T01:47:29.797Z",
+      "by": "author",
+      "kind": "published",
+      "where": "writing.lorenzowood.com",
+      "url": "https://writing.lorenzowood.com/p/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you",
+      "commit": "c1f44d20df47e1b746c63211a3d0ed30ff1d8565",
+      "syndicated": true,
+      "date": "2026-12-29"
+    },
+    {
+      "id": "d8afb7bfe8",
+      "at": "2026-12-29T01:52:48.815Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 1,
+      "wordsRemoved": 0
+    },
+    {
+      "id": "now",
+      "at": "2026-12-29T01:53:33.321Z",
+      "by": "author",
+      "kind": "published",
+      "where": "writing-internal.mithlaw.com",
+      "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+      "commit": "",
+      "date": "2018-07-20",
+      "minutes": "https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.md"
+    }
+  ]
+}
