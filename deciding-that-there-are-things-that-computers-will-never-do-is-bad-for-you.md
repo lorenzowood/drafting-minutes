@@ -563,4 +563,4 @@ Originally published on Medium at https://medium.com/@lorenzowood/deciding-that-
 
 ---
 
-*These minutes were generated from the raw events recorded while the piece was written, which are [available as JSON](https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.json), with the same items redacted. The text of each edit is in the minutes above, not in the events.*
+*These minutes were generated from the raw events recorded while the piece was written, which are [available as JSON](https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.json), with the same items redacted. They include the text as it started, every change to it and the final text, so the minutes can be checked against them.*
