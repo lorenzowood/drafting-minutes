@@ -10,7 +10,7 @@ The drafting minutes for [“Deciding that there are things that computers will 
 
 **In brief**
 
-- **LW** wrote the text, first published elsewhere and imported, then made 14 edits here (292 words added, 8 removed).
+- **LW** wrote the text, first published elsewhere and imported, then made 15 edits here (298 words added, 8 removed).
 - **HA** wrote 11 replies in discussions, suggested 1 house rule that LW adopted, wrote the alt text for 2 pictures, accepted by LW; no other part of the text.
 - **DC** ran twice, and 7 changes it suggested, such as a dead link replaced by an archived copy, were accepted by LW. 20 tasks it raised that LW settled without discussion, such as adding a word to the dictionary, are not shown.
 
@@ -395,6 +395,24 @@ source: https://mithlaw.com/writing/deciding-that-there-are-things-that-computer
 *29 December 2026*
 
 Dated 20 July 2018, when it was first published.
+
+---
+
+### LW edited
+
+*29 Dec, 01:54. 6 words added, 0 removed.*
+
+~~~~text
+published: 2018-07-20
+tags: {+artificial intelligence, automation, empathy, creativity, rant+}
+source: https://mithlaw.com/writing/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/
+~~~~
+
+---
+
+### Revised and finalised again
+
+*29 December 2026*
 
 <details><summary>The final text, by LW</summary>
 

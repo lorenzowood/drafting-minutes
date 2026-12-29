@@ -1,7 +1,7 @@
 {
   "title": "Deciding that there are things that computers will never do is bad for you",
   "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
-  "generated": "2026-12-29T01:53:33.321Z",
+  "generated": "2026-12-29T01:54:54.279Z",
   "contributors": {
     "app": {
       "abbr": "DC",
@@ -2140,14 +2140,168 @@
       "wordsRemoved": 0
     },
     {
+      "id": "fcd05b1a47",
+      "at": "2026-12-29T01:53:42.720Z",
+      "by": "author",
+      "kind": "published",
+      "where": "writing-internal.mithlaw.com",
+      "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
+      "commit": "b92240f6a57fd3db487879d66d7724f590ffc809",
+      "date": "2018-07-20",
+      "minutes": "https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.md",
+      "withheld": [],
+      "links": [
+        {
+          "id": "49fons",
+          "code": "daniel-susskind"
+        },
+        {
+          "id": "mxardq",
+          "code": "the-future-of-the-professions"
+        },
+        {
+          "id": "tocfjl",
+          "code": "xkcd-sheeple"
+        },
+        {
+          "id": "cctest",
+          "code": "the-last-kodak-moment"
+        },
+        {
+          "id": "gytbw1",
+          "code": "facebook-buys-instagram-for-1"
+        },
+        {
+          "id": "a9diew",
+          "code": "epic-fail-how-blockbuster-could"
+        },
+        {
+          "id": "mawq5y",
+          "code": "mgi-jobs-lost-jobs-gained-report"
+        },
+        {
+          "id": "lum8ds",
+          "code": "where-did-all-the-workers-go-60"
+        },
+        {
+          "id": "3u2uov",
+          "code": "tectonic-shifts-in-employment"
+        },
+        {
+          "id": "wt30cw",
+          "code": "openai"
+        },
+        {
+          "id": "3bsc5l",
+          "code": "automation-anxiety-and-the"
+        },
+        {
+          "id": "phv00n",
+          "code": "empathy"
+        },
+        {
+          "id": "pjknpy",
+          "code": "collaborate"
+        },
+        {
+          "id": "gdw0jv",
+          "code": "david-nuescheler"
+        },
+        {
+          "id": "55hrd7",
+          "code": "full-adobe-max-2017-presentation"
+        },
+        {
+          "id": "31s7ek",
+          "code": "moley-robotics"
+        },
+        {
+          "id": "dbh93d",
+          "code": "steve-jobs-connecting-the-dots"
+        },
+        {
+          "id": "rlkqhs",
+          "code": "world-leader-in-artificial"
+        },
+        {
+          "id": "dd4h6e",
+          "code": "pdf"
+        },
+        {
+          "id": "1oguqy",
+          "code": "progressive-growing-of-gans-for"
+        },
+        {
+          "id": "h2867g",
+          "code": "rutgers-artificial-intelligence"
+        },
+        {
+          "id": "3gi6c6",
+          "code": "nutshell"
+        },
+        {
+          "id": "bxugf0",
+          "code": "eliza-a-computer-program-for-the"
+        },
+        {
+          "id": "vtwbte",
+          "code": "eliza-as-a-chatbot"
+        },
+        {
+          "id": "ijztky",
+          "code": "ibm-archives-7094-data"
+        },
+        {
+          "id": "og97xk",
+          "code": "intel-labs"
+        },
+        {
+          "id": "9l3a8y",
+          "code": "toyota-concept-i"
+        },
+        {
+          "id": "5lcai0",
+          "code": "william-chergosky-9629437"
+        },
+        {
+          "id": "3a7zfo",
+          "code": "sean-gourley"
+        },
+        {
+          "id": "jg7a0r",
+          "code": "facedetect-face-detect-py-at"
+        },
+        {
+          "id": "fg8ltz",
+          "code": "ladder-io"
+        },
+        {
+          "id": "9ysm8i",
+          "code": "radical-markets-uprooting"
+        },
+        {
+          "id": "tm57pm",
+          "code": "radical-markets-uprooting-2"
+        }
+      ]
+    },
+    {
+      "id": "b4f77909e5",
+      "at": "2026-12-29T01:54:48.746Z",
+      "by": "author",
+      "kind": "edited",
+      "wordsAdded": 6,
+      "wordsRemoved": 0
+    },
+    {
       "id": "now",
-      "at": "2026-12-29T01:53:33.321Z",
+      "at": "2026-12-29T01:54:54.279Z",
       "by": "author",
       "kind": "published",
       "where": "writing-internal.mithlaw.com",
       "url": "https://writing-internal.mithlaw.com/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you/",
       "commit": "",
-      "date": "2018-07-20",
+      "date": "2026-12-29",
       "minutes": "https://github.com/lorenzowood/drafting-minutes/blob/main/deciding-that-there-are-things-that-computers-will-never-do-is-bad-for-you.md"
     }
   ]
