@@ -414,6 +414,14 @@ source: https://mithlaw.com/writing/deciding-that-there-are-things-that-computer
 
 *29 December 2026*
 
+---
+
+### Republished
+
+*29 December 2026*
+
+Dated 20 July 2018, when it was first published.
+
 <details><summary>The final text, by LW</summary>
 
 ~~~~text
